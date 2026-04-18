@@ -1,0 +1,38 @@
+body{
+    background-image: url(../Gemini_Generated_Image_z1wwy8z1wwy8z1ww~2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#clock{
+    font-size: 50pt;
+    font-weight: bold;
+    font-family: monospace;
+    text-align: center;
+    color: rgb(38, 38, 38);
+    margin-top: 235px;
+    
+}
+.ary{
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    font-size: 8pt;
+    text-align: center;
+}
+.ary-container{
+    margin-left: 530px;
+    width: 8%;
+    border: none;
+    border-radius: 5pt;
+    padding-top: 1px;
+    padding-bottom: 1px;
+    background-color: rgb(72, 144, 222);
+}
